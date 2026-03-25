@@ -1,0 +1,406 @@
+[
+  {
+    "slug": "melanie-perkins",
+    "name": "Melanie Perkins",
+    "company": "Canva",
+    "role": "CEO & Co-founder",
+    "accent": "#E8C468",
+    "tagline": "Rejected by 100+ investors. Built a $42B company anyway.",
+    "headline": "From a yearbook tool in her mother's lounge room to one of the most valuable private companies in the world.",
+    "podcastDate": "2025-11-02",
+    "youtubeUrl": "https://www.youtube.com/watch?v=-LywX3T5Scc",
+    "videoId": "-LywX3T5Scc",
+    "stats": [
+      { "label": "Valuation", "value": "$42B" },
+      { "label": "Annual Revenue", "value": "$3.3B" },
+      { "label": "Investors Who Said No", "value": "100+" },
+      { "label": "Years Profitable", "value": "8" }
+    ],
+    "timeline": [
+      {
+        "year": "2007",
+        "title": "The First Frustration",
+        "description": "University student Melanie starts teaching design to classmates and keeps noticing the same thing: the tools are absurdly complicated for what most people actually need."
+      },
+      {
+        "year": "2008",
+        "title": "Fusion Books",
+        "description": "Launches a yearbook-publishing platform out of her mother's lounge room in Perth, Australia. Small, local, but something is forming."
+      },
+      {
+        "year": "2011",
+        "title": "One Question",
+        "description": "A customer asks: \"Can I use this for newsletters?\" The pivot to Canva begins."
+      },
+      {
+        "year": "2011–2013",
+        "title": "A Hundred No's",
+        "description": "Over 100 investor rejections. Each one becomes a new slide in the pitch deck."
+      },
+      {
+        "year": "2013",
+        "title": "Canva Launches",
+        "description": "First public version goes live. Within a year, over 750,000 designs created."
+      },
+      {
+        "year": "2016–2018",
+        "title": "The Dark Tunnel",
+        "description": "A front-end rewrite expected to take six months stretches into two years. A product company unable to ship a single feature."
+      },
+      {
+        "year": "2024",
+        "title": "Column B Realized",
+        "description": "$3.3B in revenue, profitable for 8 straight years, used in over 190 countries."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "the-origin",
+        "title": "The Origin",
+        "body": "Melanie Perkins wasn't a tech founder waiting to happen. She was a university student in Perth, Australia, who started teaching fellow students how to use design software — and kept noticing the same thing: the tools were absurdly complicated for what most people actually needed. Out of that frustration came Fusion Books, a yearbook-publishing platform she ran out of her mother's lounge room. It was small. It was local. But something was forming.",
+        "pullQuote": "It was really clear in my mind that it was the future and I thought the investors were wrong, frankly.",
+        "pullQuoteAttribution": "Melanie Perkins"
+      },
+      {
+        "id": "one-question",
+        "title": "One Question Changed Everything",
+        "body": "A few years into Fusion Books, a customer asked a simple question: \"Can I use this for newsletters?\" Melanie recognized it immediately. They weren't just building a yearbook tool — they were building a new way for anyone to create anything. The vision for Canva took shape: online, collaborative, and accessible to the entire world, not just designers. She saw a future that seemed obvious to her and invisible to everyone else."
+      },
+      {
+        "id": "hundred-nos",
+        "title": "A Hundred No's",
+        "body": "The pitch circuit was grueling. Over 100 investors passed. The rejections came with reasons: the market wasn't big enough, the competition was too strong, the idea had been tried before. But Melanie treated each no as product research. \"Market's not big enough\" became a new slide proving the market was enormous. \"Same as another company\" became a competitive landscape map showing the exact gap Canva would fill. By the end, the pitch deck pre-answered every objection before it could be raised.",
+        "pullQuote": "Their feedback made us stronger and made our pitch deck stronger. At the start it was this idea, and through the copious amounts of rejection, it got stronger and more refined.",
+        "pullQuoteAttribution": "Melanie Perkins"
+      },
+      {
+        "id": "dark-tunnel",
+        "title": "Two Years of Darkness",
+        "body": "In the middle of Canva's rise came the hardest test. The team started a front-end rewrite expected to take six months. Two years later, they were still in it — a product company that couldn't ship a single feature. Melanie bought rubber ducks, built a game board, turned the whole team into trackers of a shared bath toy race. It was partly bonding. Partly just surviving. But without it, cross-platform support and real-time collaboration would never have existed.",
+        "pullQuote": "We're in a dark, dark tunnel that we could hardly see the end of. A product company not shipping product is not really a recipe for fun.",
+        "pullQuoteAttribution": "Melanie Perkins"
+      },
+      {
+        "id": "column-b",
+        "title": "Column B Thinking",
+        "body": "Canva's operating philosophy isn't about the bricks you have in front of you — it's about imagining the castle you want to build and working backwards. Melanie calls it Column B. Column A is realistic, additive, constrained by today. Column B is the future you want to will into existence, even if it's currently impossible. At Canva, Crazy Big Goals aren't motivational slogans — they're tracked quarterly, celebrated with plate-smashing and dove-releases, and laddered directly to the mission.",
+        "pullQuote": "The thing that I love about a crazy big goal is that you feel completely inadequate before it. You want to work really hard to will it into existence.",
+        "pullQuoteAttribution": "Melanie Perkins"
+      }
+    ],
+    "sourceFile": "podcasts/melanie-perkins.md"
+  },
+  {
+    "slug": "grant-lee",
+    "name": "Grant Lee",
+    "company": "Gamma",
+    "role": "CEO & Co-founder",
+    "accent": "#FF4F2B",
+    "tagline": "An investor called it the worst idea he'd ever heard. Then hung up.",
+    "headline": "From a corner of a London kitchen, pitching after the kids were asleep, to $100M ARR without running a single ad.",
+    "podcastDate": "2025-11-13",
+    "youtubeUrl": "https://www.youtube.com/watch?v=gY-WFvJX15I",
+    "videoId": "gY-WFvJX15I",
+    "stats": [
+      { "label": "Annual Revenue", "value": "$100M" },
+      { "label": "Daily Signups at Peak", "value": "20,000+" },
+      { "label": "Marketing Budget", "value": "$0" },
+      { "label": "Founding Year", "value": "2020" }
+    ],
+    "timeline": [
+      {
+        "year": "2020",
+        "title": "Pandemic Founding",
+        "description": "Grant starts Gamma during peak lockdown — a first-time founder living in London with two small kids, pitching via Zoom between 8pm and 2am."
+      },
+      {
+        "year": "2020",
+        "title": "\"Worst Idea I've Ever Heard\"",
+        "description": "An investor delivers this verdict, then hangs up mid-pitch. Instead of quitting, Grant treats it as a signal to obsess over growth from day one."
+      },
+      {
+        "year": "2022",
+        "title": "Product Hunt #1",
+        "description": "Gamma wins product of the day, week, and month. But the metrics reveal the engine isn't working — no organic word-of-mouth, no pull."
+      },
+      {
+        "year": "2022–2023",
+        "title": "The Bet",
+        "description": "With 12 people and low runway, the team goes all-in on making the first 30 seconds of the product feel magical. Nothing else ships for months."
+      },
+      {
+        "year": "2023",
+        "title": "The Relaunch",
+        "description": "March 2023: signups go from 2,000/day to 5,000 to 10,000 to 20,000+ per day. No advertising. Pure word of mouth."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "pandemic-bet",
+        "title": "The Pandemic Bet",
+        "body": "Grant Lee became a founder during the strangest possible conditions: pandemic lockdown, two small kids, living in London, no office. His office was a corner between the kitchenette and the laundry room, a fake Zoom background propped up behind him. He pitched investors from 8pm to 2am after the children were asleep. It was the kind of origin story that doesn't sound plausible until you see the outcome."
+      },
+      {
+        "id": "worst-idea",
+        "title": "\"Worst Idea I've Ever Heard\"",
+        "body": "On his third investor pitch, Grant got a verdict: \"That has to be the worst pitch, worst idea I have ever heard. Not only are you trying to go against incumbents, you're going against incumbents that have massive distribution. You are never going to succeed.\" Then the investor hung up. Before Grant could even formulate a response, he was listening to silence. He sat with it. And instead of folding, he decided the investor might be right about one thing: growth was going to have to be extraordinary.",
+        "pullQuote": "That has to be the worst pitch, worst idea I have ever heard. You are never going to succeed.",
+        "pullQuoteAttribution": "An early investor (then hung up)"
+      },
+      {
+        "id": "false-summit",
+        "title": "The False Summit",
+        "body": "In August 2022, Gamma launched on Product Hunt and won product of the day, the week, and the month. Most founders would declare victory. Grant looked at the data. The initial spike had flattened. There was no organic virality, no word of mouth pulling new users in. The product wasn't growing on its own. \"We could have fooled ourselves into thinking we had product-market fit,\" he said later. \"I think that would have been a trap.\"",
+        "pullQuote": "We could have fooled ourselves into thinking we had product-market fit. I think that would've been a trap.",
+        "pullQuoteAttribution": "Grant Lee"
+      },
+      {
+        "id": "bet-the-company",
+        "title": "Bet the Company",
+        "body": "With 12 people and low runway, Grant called an all-hands. The message was simple: they were going to do everything possible to make the first 30 seconds of the product feel magical — so magical that every new user would tell all their friends. For 3–4 months, nothing else shipped. The entire team focused on a single onboarding moment. It was, Grant admits, a bet-the-company decision made with no guarantee of outcome."
+      },
+      {
+        "id": "the-pull",
+        "title": "The Pull",
+        "body": "The relaunch came in late March 2023. The first day: a couple thousand signups. The next: 5,000. Then 10,000. Then 20,000+. And it kept going up. There were no ads, no PR campaign, no influencer partnerships. The product was simply spreading itself. Grant describes the feeling precisely: \"For the first time, we really felt this pull. We didn't have to do anything. The product was just growing.\" That distinction — push versus pull — is the whole game.",
+        "pullQuote": "For the first time we really felt this pull. We didn't have to do anything. The product was just growing. And it was just such a distinct difference.",
+        "pullQuoteAttribution": "Grant Lee"
+      }
+    ],
+    "sourceFile": "podcasts/grant-lee.md"
+  },
+  {
+    "slug": "eoghan-mccabe",
+    "name": "Eoghan McCabe",
+    "company": "Intercom",
+    "role": "CEO & Co-founder",
+    "accent": "#00D4FF",
+    "tagline": "He built it, got sick, watched it nearly die, then came back and declared war.",
+    "headline": "Five quarters of decline. One month after returning, ChatGPT launched. He called it a gift.",
+    "podcastDate": "2025-08-21",
+    "youtubeUrl": "https://www.youtube.com/watch?v=eqRJGXLPFb0",
+    "videoId": "eqRJGXLPFb0",
+    "stats": [
+      { "label": "ARR at Transformation", "value": "$200M+" },
+      { "label": "Employee Turnover", "value": "40%" },
+      { "label": "Approval Rating (15 mo. later)", "value": "98–99%" },
+      { "label": "Quarters of Decline", "value": "5" }
+    ],
+    "timeline": [
+      {
+        "year": "2011",
+        "title": "Intercom Founded",
+        "description": "Eoghan co-founds Intercom with the mission to make internet business personal."
+      },
+      {
+        "year": "2020",
+        "title": "Stepping Back",
+        "description": "After years of illness — mold toxins, tick-borne disease — Eoghan steps back from the CEO role. The company starts to drift."
+      },
+      {
+        "year": "2021–2022",
+        "title": "The Decline",
+        "description": "Five straight quarters of sequential decline in net new ARR. The company approaches $0 net new ARR — the edge of negative growth territory."
+      },
+      {
+        "year": "2022",
+        "title": "The Return",
+        "description": "Despite wanting to move on to new adventures, he can't watch the company he built fade away. He comes back."
+      },
+      {
+        "year": "2022",
+        "title": "ChatGPT Launches",
+        "description": "One month after his return. The AI engineers immediately say: this is different. Within six weeks, a working beta of Fin exists."
+      },
+      {
+        "year": "2023–2024",
+        "title": "Wartime",
+        "description": "40% employee turnover. New values written as a sharp knife. Soft coup attempts. Then: 98-99% employee approval 15 months later."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "the-unraveling",
+        "title": "The Unraveling",
+        "body": "Eoghan McCabe built Intercom into a company with hundreds of millions in ARR and a mission he believed in deeply: make internet business personal. Then he got sick. Mold toxins, tick-borne illness — years of it. He stepped back from the CEO role in 2020. And without him at the helm, something subtle but damaging happened. The strategy became diluted and unfocused. Energy drained from the organization. Five consecutive quarters of declining net new ARR followed, with the company approaching zero — the threshold of negative growth.",
+        "pullQuote": "We were about to hit $0 net new ARR, which means we would've been in negative growth territory.",
+        "pullQuoteAttribution": "Eoghan McCabe"
+      },
+      {
+        "id": "the-return",
+        "title": "The Return",
+        "body": "He didn't want to come back. He'd been sick for years. He wanted new adventures, new chapters. But he had too much pride for the thing he'd built to watch it fade away. So he returned. What happened next had the narrative tidiness of a movie, but he insists it wasn't planned: one month after he came back as CEO, ChatGPT launched and changed everything. \"It would be really neat and tidy to say I knew AI was coming and had to save this thing,\" he said. \"Actually, I just got whacked across the head by it. But it also ended up being a gift.\""
+      },
+      {
+        "id": "gift",
+        "title": "A Gift Disguised as a Threat",
+        "body": "Intercom had an AI group already building rudimentary bots. When GPT-3.5 hit, those engineers said immediately: this is different, and it's going to be disruptive to customer service. They were right. Just six weeks after the launch, Intercom had a working beta of Fin — their AI customer service agent. They had advantages most companies didn't: 30,000 paying customers, hundreds of thousands of active users, and millions of data points to work with. The company that had been anti-bot, anti-AI for years pivoted completely.",
+        "pullQuote": "I got whacked across the head by this AI thing, but it also ended up being a gift.",
+        "pullQuoteAttribution": "Eoghan McCabe"
+      },
+      {
+        "id": "wartime",
+        "title": "Wartime",
+        "body": "The transformation was not gentle. Eoghan declared this a wartime company. He rewrote the company values — not to inspire, but to cut. \"I designed them to be a sharp knife,\" he said, \"to remove the parts of the company I knew wouldn't be effective.\" He became dictatorial where he'd previously been collaborative. He stopped projects, halted office expansion, gave away $50 million in ARR to simplify pricing. Over two years, 40% of the company left or was asked to leave. There were letters sent to the board. Attempts at a soft coup.",
+        "pullQuote": "I rewrote the values designed to be a sharp knife to cut out the parts of the company that I just knew wouldn't be effective.",
+        "pullQuoteAttribution": "Eoghan McCabe"
+      },
+      {
+        "id": "the-other-side",
+        "title": "The Other Side",
+        "body": "Fifteen months after the transformation began, Intercom ran an anonymous employee survey. Management approval: 98–99%. The people who remained — after all the exits, after the friction, after the restructuring — turned out to be exactly the people he would have chosen from scratch. \"Entrepreneurial, brave, inspiring, happy.\" He had the lowest Glassdoor CEO rating when he returned. He had near-universal approval 15 months later. The company that was almost dead had become one of the most successful AI transformations of any organization at its scale.",
+        "pullQuote": "I don't know a single company of our size and age that has pivoted this hard to AI and been as successful. But we also previously were screwed — we had no choice.",
+        "pullQuoteAttribution": "Eoghan McCabe"
+      }
+    ],
+    "sourceFile": "podcasts/eoghan-mccabe.md"
+  },
+  {
+    "slug": "andrew-wilkinson",
+    "name": "Andrew Wilkinson",
+    "company": "Tiny",
+    "role": "Co-founder",
+    "accent": "#8FB86E",
+    "tagline": "75 businesses. Lost $10M in one of them. Learned something every time.",
+    "headline": "Why the most important business decision you'll ever make is choosing a pond with fewer fishermen.",
+    "podcastDate": "2025-07-03",
+    "youtubeUrl": "https://www.youtube.com/watch?v=HJIQhbKHhRo",
+    "videoId": "HJIQhbKHhRo",
+    "stats": [
+      { "label": "Businesses Started", "value": "75+" },
+      { "label": "Annual Revenue", "value": "~$300M" },
+      { "label": "Capital Raised", "value": "$0" },
+      { "label": "Biggest Single Loss", "value": "$10M" }
+    ],
+    "timeline": [
+      {
+        "year": "Early 2000s",
+        "title": "The Lucky First Win",
+        "description": "Andrew starts Metalab, a web design agency. It works immediately. He gets paid $5,000, does the work, and builds confidence that business is learnable."
+      },
+      {
+        "year": "Mid 2000s",
+        "title": "The Graveyard",
+        "description": "Pizzeria. Designer cat furniture. Online DJ school. Skin cream. Every dollar he made from Metalab gets poured into businesses that fail instantly."
+      },
+      {
+        "year": "2010s",
+        "title": "Flow",
+        "description": "Pours $10M into a project management tool to compete with Asana. Loses it all. \"I'm Fiji deciding to invade the United States,\" he says later."
+      },
+      {
+        "year": "2010s",
+        "title": "The Shift",
+        "description": "Starts acquiring businesses instead of starting them. Applies the \"fish where the fish are\" principle — boring markets, low competition, real margins."
+      },
+      {
+        "year": "Present",
+        "title": "Tiny",
+        "description": "~$300M in annual revenue. Bootstrapped. The holding company built by someone who learned what not to do across 75 attempts."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "first-win",
+        "title": "The Lucky First Win",
+        "body": "Andrew Wilkinson's first company was Metalab, a web design agency. It worked almost immediately — and that, he now understands, was both lucky and critical. \"All I had to do was know how to build websites and be able to talk to customers. Once they said yes, I sent an invoice, did the work, and that was it.\" That early win gave him something more valuable than revenue: a story he could tell himself. I'm good at business. I can do this. Keep going.",
+        "pullQuote": "I think it's so critical that people choose a business where they get that initial win — where they build that muscle memory.",
+        "pullQuoteAttribution": "Andrew Wilkinson"
+      },
+      {
+        "id": "graveyard",
+        "title": "The Graveyard",
+        "body": "What followed was years of expensive education. Every dollar that Metalab generated, Andrew poured into new ventures. A pizzeria. Designer cat furniture. An online DJ school. A skin cream business. Every single one failed immediately. And then came the biggest mistake: Flow, a project management tool he built to compete directly with Asana — a company with hundreds of millions in venture funding. He poured $10M into it. \"I'm Fiji deciding to invade the United States,\" he says of that period. \"Completely, completely silly.\"",
+        "pullQuote": "It was all my own money — poured $10 million into it, lit it on fire trying to compete with Asana.",
+        "pullQuoteAttribution": "Andrew Wilkinson"
+      },
+      {
+        "id": "fish",
+        "title": "Fish Where the Fish Are",
+        "body": "The lesson that reorganized everything came from Charlie Munger: fish where the fish are. Don't go to the pond crowded with fishermen with better equipment and more experience. Find the small fishing hole where there are lots of fish and almost no one casting a line. Competition is the enemy of margin. The businesses that look boring — that nobody pitches on Twitter, that no one talks about at dinner parties — are often the ones quietly generating $20M a year.",
+        "pullQuote": "Nobody wakes up and goes, \"I want to make form-filling software.\" But I think they would if they knew it made $20 million a year.",
+        "pullQuoteAttribution": "Andrew Wilkinson"
+      },
+      {
+        "id": "75-businesses",
+        "title": "The 75-Business Education",
+        "body": "Andrew has been involved in over 75 companies. He describes himself as an inch deep and a mile wide. He's seen almost every business model under the sun — the pressure washing company, the coffee business, the media properties, the SaaS tools, the consumer apps. Most of them taught him pattern recognition: what makes a real business versus what makes a job. \"A cafe, if it doesn't get to reasonable scale, is just a job. You didn't buy a business. You bought yourself a position.\""
+      },
+      {
+        "id": "lifestyle-vs-empire",
+        "title": "Lifestyle vs. Empire",
+        "body": "Andrew's most provocative argument is also his most earnest: the Things guy won. Things is a to-do app that's existed for 20 years, built by 1–3 people, bootstrapped, with a loyal following of true fans and no interest in Android, APIs, or enterprise features. By market share, it lost to every competitor. By the measure of its creator's life — recurring revenue, beautiful software, total control, no board, no investors — it may be the most successful software business ever made. \"If Dustin Moskovitz was running Things, he'd be miserable. If the Things guy was running Asana, he would probably kill himself.\"",
+        "pullQuote": "I am generally much more in the camp of the Things guy has won, not Dustin Moskovitz.",
+        "pullQuoteAttribution": "Andrew Wilkinson"
+      }
+    ],
+    "sourceFile": "podcasts/andrew-wilkinson.md"
+  },
+  {
+    "slug": "brian-halligan",
+    "name": "Brian Halligan",
+    "company": "HubSpot",
+    "role": "Co-founder & Former CEO",
+    "accent": "#C9B99A",
+    "tagline": "15 years building HubSpot. Now he teaches what he learned to the founders who come after.",
+    "headline": "The man who coined \"inbound marketing\" on what makes founders remarkable, why scaling is harder than ever, and what he watches for in a room.",
+    "podcastDate": "2026-02-15",
+    "youtubeUrl": "https://www.youtube.com/watch?v=xyeJ-WqOD5I",
+    "videoId": "xyeJ-WqOD5I",
+    "stats": [
+      { "label": "HubSpot Revenue at Exit", "value": "$2B+" },
+      { "label": "Years as CEO", "value": "15" },
+      { "label": "Founders Coached", "value": "Hundreds" },
+      { "label": "Sequoia Portfolio Co.", "value": "CEO Coach" }
+    ],
+    "timeline": [
+      {
+        "year": "2006",
+        "title": "HubSpot Founded",
+        "description": "Brian co-founds HubSpot with Dharmesh Shah, coining \"inbound marketing\" — the bet that buyers had fundamentally changed how they discover and evaluate products."
+      },
+      {
+        "year": "2014",
+        "title": "IPO",
+        "description": "HubSpot goes public on the NYSE."
+      },
+      {
+        "year": "2020",
+        "title": "Stepping Back",
+        "description": "Brian steps down as CEO after 15 years at the helm."
+      },
+      {
+        "year": "2022+",
+        "title": "Sequoia Coach",
+        "description": "Becomes in-house CEO coach at Sequoia Capital, running peer learning groups for founders at every stage."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "the-observation",
+        "title": "The Observation",
+        "body": "Brian Halligan co-founded HubSpot in 2006 on a single observation: the way buyers discovered and evaluated products had changed completely, but the way companies sold to them had not. Outbound tactics — cold calls, trade shows, purchased lists — were becoming less effective while buyers were increasingly researching online before they ever spoke to a salesperson. The company built around this insight became a $2B+ revenue business and coined the phrase \"inbound marketing\" in the process."
+      },
+      {
+        "id": "lock",
+        "title": "The LOCK Framework",
+        "body": "After 15 years building and running HubSpot and now coaching hundreds of founders at Sequoia, Brian has developed a clear view of what makes the difference. He calls it LOCK: Lovable (would you crawl across broken glass to work for this person?), Obsession (deep, persistent focus on the specific problem — not something they thought of six months ago), a Chip on the shoulder (almost universally present in great founders), and Knowledge (deep domain fluency, not surface familiarity). The fifth, silent element: Student — constantly learning, going deep into history, not just absorbing information but sitting with it.",
+        "pullQuote": "Almost all the greats have a chip on their shoulder. I don't know exactly why, but I've never seen a great founder without one.",
+        "pullQuoteAttribution": "Brian Halligan"
+      },
+      {
+        "id": "starting-vs-scaling",
+        "title": "Starting vs. Scaling",
+        "body": "Brian's most concise observation about the current era: starting a company has never been easier, and scaling one into a durable, high-impact organization has never been harder. The tools, the access to capital, the distribution channels — all of it has lowered the barrier to founding. But the competitive dynamics, the talent demands, the organizational complexity at scale — all of it has gotten more brutal. The gap between a promising startup and a real company is wider than it looks from the outside.",
+        "pullQuote": "Starting a company has never been easier. Scaling one into a durable, high-impact organization has never been harder.",
+        "pullQuoteAttribution": "Brian Halligan"
+      },
+      {
+        "id": "kids-table",
+        "title": "The Kids Table",
+        "body": "At Sequoia, Brian runs two cohorts. The \"kids table\" — CEOs of companies under 100 people — and the \"adults table\" — CEOs of companies over 100. The distinction matters because the problems are categorically different. Below 100, you're figuring out what you're building and whether anyone wants it. Above 100, you're figuring out how to build an organization that can keep winning as it grows. The founders who navigate the gap between these two tables are the ones who end up building something that lasts."
+      }
+    ],
+    "sourceFile": "podcasts/brian-halligan.md"
+  }
+]

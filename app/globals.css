@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+/* ─── Design Tokens ──────────────────────────────────────── */
+:root {
+  /* Base palette */
+  --color-bg: #0C0B09;
+  --color-surface: #141311;
+  --color-border: rgba(255, 255, 255, 0.07);
+  --color-text-primary: #F0EDE8;
+  --color-text-secondary: rgba(240, 237, 232, 0.65);
+  --color-text-muted: rgba(240, 237, 232, 0.24);
+
+  /* Typography */
+  --font-display: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --font-ui: var(--font-syne), 'Syne', sans-serif;
+
+  /* Type scale */
+  --size-display: clamp(3.5rem, 11vw, 13rem);
+  --size-hero: clamp(1.75rem, 4vw, 4.5rem);
+  --size-chapter-num: clamp(7rem, 17vw, 20rem);
+
+  /* Spacing */
+  --space-section: clamp(5rem, 10vw, 12rem);
+  --space-readable: 66ch;
+
+  /* Per-founder accent — overridden via data-founder */
+  --founder-accent: #E8C468;
+}
+
+/* ─── Founder Accent Overrides ───────────────────────────── */
+[data-founder="melanie-perkins"] { --founder-accent: #E8C468; }
+[data-founder="grant-lee"]       { --founder-accent: #FF4F2B; }
+[data-founder="eoghan-mccabe"]   { --founder-accent: #00D4FF; }
+[data-founder="andrew-wilkinson"]{ --founder-accent: #8FB86E; }
+[data-founder="brian-halligan"]  { --founder-accent: #C9B99A; }
+
+/* ─── Tailwind Theme Bridge ──────────────────────────────── */
+@theme inline {
+  --font-sans: var(--font-ui);
+  --font-serif: var(--font-display);
+  --color-background: var(--color-bg);
+  --color-foreground: var(--color-text-primary);
+}
+
+/* ─── Base Reset ──────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+}
+
+body {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.6;
+  min-height: 100dvh;
+  background-color: var(--color-bg);
+  overflow-x: hidden;
+}
+
+/* ─── Grain Texture ───────────────────────────────────────── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+/* ─── Selection ────────────────────────────────────────────── */
+::selection {
+  background: var(--founder-accent);
+  color: var(--color-bg);
+}
+
+/* ─── Typography Utilities ─────────────────────────────────── */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-ui {
+  font-family: var(--font-ui);
+}
+
+.text-display {
+  font-family: var(--font-display);
+  font-size: var(--size-display);
+  font-weight: 400;
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+}
+
+.text-accent {
+  color: var(--founder-accent);
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--founder-accent);
+}
